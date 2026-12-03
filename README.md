@@ -1,2 +1,1 @@
-# hexlet-go
-first program on go
+Мой проект на Go
