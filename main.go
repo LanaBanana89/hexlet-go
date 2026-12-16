@@ -7,6 +7,6 @@ import (
 )
 
 func main() {
-	color.Set(color.FgYellow)
+	color.Set(color.FgGreen)
 	fmt.Println(greeting.Hello())
 }
