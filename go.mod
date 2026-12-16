@@ -1,4 +1,4 @@
-module hexlet-go
+module github.com/LanaBanana89/hexlet-go
 
 go 1.27.4
 

@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 	"github.com/fatih/color"
-	"hexlet-go/greeting"
+	"github.com/LanaBanana89/hexlet-go/greeting"
 )
 
 func main() {
